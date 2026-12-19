@@ -1,7 +1,7 @@
 Summary:	Sounds for LightLang Dictionary
 Name:		lightlang-sounds
 Version:	0.0.1
-Release:	3
+Release:	4
 License:	GPLv2+
 Group:		Office
 Url:		https://lightlang.org.ru
